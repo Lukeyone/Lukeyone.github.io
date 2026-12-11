@@ -3,23 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#08111f">
-  <meta name="description" content="Lachlan McDonald is an applied AI and machine learning engineer building reliable agentic, deep-learning, data and software systems.">
-  <meta property="og:title" content="Lachlan McDonald — Applied AI & Machine Learning Engineer">
-  <meta property="og:description" content="Agentic AI, PyTorch, scientific machine learning, data engineering and production-minded software.">
+  <meta name="theme-color" content="#0a0f1a">
+  <title>Lachlan McDonald | Applied AI, Data &amp; Software Engineer</title>
+  <meta name="description" content="Lachlan McDonald is a Brisbane-based applied AI, data and software engineer who builds reliable AI, machine-learning and automation systems with human review built in.">
+  <link rel="canonical" href="https://lukeyone.github.io/">
+  <meta property="og:title" content="Lachlan McDonald | Applied AI, Data &amp; Software Engineer">
+  <meta property="og:description" content="AI agents, machine learning, data engineering and production-minded software, with case studies and measurable outcomes.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://lukeyone.github.io/">
-  <meta property="og:image" content="https://avatars.githubusercontent.com/u/3060457?v=4">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/3060457?s=800&amp;v=4">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Lachlan McDonald — Applied AI & Machine Learning Engineer">
-  <meta name="twitter:description" content="Reliable agentic AI, deep-learning, data and software systems.">
-  <title>Lachlan McDonald — Applied AI & Machine Learning Engineer</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <script>document.documentElement.classList.add('js')</script>
-  <link rel="stylesheet" href="styles-base.css">
-  <link rel="stylesheet" href="styles-projects.css">
-  <link rel="stylesheet" href="styles-sections.css">
-  <link rel="stylesheet" href="styles-responsive.css">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      root.classList.add('js');
+      try {
+        var saved = localStorage.getItem('theme');
+        if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
+        else if (window.matchMedia('(prefers-color-scheme: light)').matches) root.dataset.theme = 'light';
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="home.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -27,28 +33,15 @@
     "name": "Lachlan McDonald",
     "url": "https://lukeyone.github.io/",
     "image": "https://avatars.githubusercontent.com/u/3060457?v=4",
-    "jobTitle": "Applied AI and Machine Learning Engineer",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Brisbane",
-      "addressRegion": "Queensland",
-      "addressCountry": "AU"
-    },
-    "sameAs": [
-      "https://github.com/Lukeyone",
-      "https://www.linkedin.com/in/lachlanmcdonaldtech"
+    "email": "mailto:lachlanmcdonald2000@gmail.com",
+    "jobTitle": "Applied AI, Data and Software Engineer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Brisbane", "addressRegion": "Queensland", "addressCountry": "AU" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Deakin University" },
+      { "@type": "CollegeOrUniversity", "name": "The University of Queensland" }
     ],
-    "knowsAbout": [
-      "Applied artificial intelligence",
-      "Machine learning",
-      "PyTorch",
-      "Multi-agent systems",
-      "Retrieval-augmented generation",
-      "Scientific machine learning",
-      "Data engineering",
-      "Software engineering",
-      "Mineral resource security"
-    ]
+    "sameAs": ["https://github.com/Lukeyone", "https://www.linkedin.com/in/lachlanmcdonaldtech"],
+    "knowsAbout": ["Applied artificial intelligence", "AI agents", "Machine learning", "PyTorch", "Data engineering", "Software engineering", "Workflow automation"]
   }
   </script>
 </head>
@@ -57,337 +50,346 @@
 
   <header class="site-header" data-header>
     <div class="shell nav-wrap">
-      <a class="brand" href="#top" aria-label="Lachlan McDonald home">
-        <span class="brand-mark">LM</span>
-        <span class="brand-text">Lachlan McDonald</span>
-      </a>
-      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle><span></span><span></span></button>
-      <nav class="site-nav" aria-label="Primary navigation" data-nav>
-        <a href="#work">Work</a>
-        <a href="#research">Research</a>
+      <a class="brand" href="#top" aria-label="Lachlan McDonald, back to top"><span class="brand-mark">LM</span><span>Lachlan McDonald</span></a>
+      <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+        <a href="#featured">Featured</a>
+        <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
-        <a href="#about">About</a>
-        <a class="nav-cta" href="mailto:lachlanmcdonald2000@gmail.com">Contact</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <div class="nav-actions">
+        <button class="icon-button" type="button" aria-label="Toggle light and dark theme" data-theme-toggle>
+          <svg class="theme-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+          <svg class="theme-icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-button nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
   </header>
 
   <main id="main">
+    <!-- Hero -->
     <section class="hero" id="top">
-      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
-      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
       <div class="shell hero-grid">
-        <div class="hero-copy reveal">
-          <div class="availability"><span></span> Brisbane, Australia · Available and willing to relocate to Sydney for full-time work</div>
-          <p class="eyebrow">Applied AI · Machine Learning · Software Engineering</p>
-          <h1>I build AI systems that make complex evidence usable.</h1>
-          <p class="hero-lede">Applied AI and machine learning engineer combining agentic workflows, PyTorch, scientific modelling, data engineering and production-minded software.</p>
+        <div class="reveal">
+          <span class="status"><i></i> Brisbane, Australia · Open to full-time roles and relocation anywhere in Australia</span>
+          <h1>I build AI systems that make <span>complex evidence usable.</span></h1>
+          <p class="hero-lede">Applied AI, data and software engineer. I design AI agents, machine-learning models and automation that hold up when inputs are messy, sources conflict and real people need to review the result.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
-            <a class="button button-secondary" href="https://github.com/Lukeyone" target="_blank" rel="noreferrer">View GitHub</a>
-          </div>
-          <div class="hero-links" aria-label="Professional links">
-            <a href="https://www.linkedin.com/in/lachlanmcdonaldtech" target="_blank" rel="noreferrer">LinkedIn</a><span>·</span><a href="mailto:lachlanmcdonald2000@gmail.com">Email</a>
+            <a class="button button-primary" href="#projects">See my work</a>
+            <a class="button" href="mailto:lachlanmcdonald2000@gmail.com">Email me</a>
+            <a class="button" href="https://github.com/Lukeyone" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button" href="https://www.linkedin.com/in/lachlanmcdonaldtech" target="_blank" rel="noreferrer">LinkedIn</a>
           </div>
         </div>
-
-        <aside class="hero-panel reveal" aria-label="Selected outcomes">
-          <div class="panel-topline"><span>Selected outcomes</span><span class="signal"><i></i> Evidence-led</span></div>
-          <div class="outcome outcome-featured"><div><p>Document review time</p><strong>60 → 15 min</strong></div><span class="outcome-change">−75%</span></div>
-          <div class="outcome-grid">
-            <div class="outcome"><p>Crowdfunding classifier</p><strong>88.5% ROC-AUC</strong></div>
-            <div class="outcome"><p>Pest image classifier</p><strong>0.83 weighted F1</strong></div>
-            <div class="outcome"><p>GPT-2 in-domain PPL</p><strong>24.55 → 10.14</strong></div>
-            <div class="outcome"><p>Report preparation</p><strong>2h → 30m</strong></div>
+        <aside class="hero-card reveal" aria-label="Profile and selected outcomes">
+          <img src="https://avatars.githubusercontent.com/u/3060457?s=320&amp;v=4" alt="Portrait of Lachlan McDonald" width="112" height="112">
+          <h2>Lachlan McDonald</h2>
+          <p>MDataSc (Distinction) · BE (Hons) Software</p>
+          <div class="stats">
+            <div class="stat"><strong>60 → 15 min</strong><span>Loan document review</span></div>
+            <div class="stat"><strong>~90% faster</strong><span>Prospect research and drafting</span></div>
+            <div class="stat"><strong>18% → 42%</strong><span>Crowdfunding programme success</span></div>
+            <div class="stat"><strong>2 h → 30 min</strong><span>Report preparation</span></div>
           </div>
-          <p class="panel-note">Metrics are tied to the documented experiment or commercial workflow described in each case study.</p>
         </aside>
       </div>
     </section>
 
-    <section class="proof-strip" aria-label="Core strengths">
-      <div class="shell proof-grid">
-        <div><span>01</span><strong>Bounded agentic systems</strong><p>Typed state, explicit handoffs, deterministic controls and human review.</p></div>
-        <div><span>02</span><strong>Experimental ML</strong><p>Baselines, failure analysis, domain shift and honest limitations.</p></div>
-        <div><span>03</span><strong>End-to-end engineering</strong><p>Data, APIs, interfaces, tests, CI and operational documentation.</p></div>
-      </div>
-    </section>
-
-    <section class="section work-section" id="work">
+    <!-- Featured -->
+    <section class="section section-alt" id="featured">
       <div class="shell">
-        <div class="section-heading reveal">
-          <div><p class="eyebrow">Selected engineering work</p><h2>Systems built for real constraints.</h2></div>
-          <p>Current repository evidence, sanitised public demonstrations and clearly labelled private work.</p>
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Featured work</p><h2>Flagship builds</h2></div>
+          <p>Two systems that show how I work end to end: secure data handling, AI where it helps, and a person in control of every decision that matters.</p>
         </div>
-
-        <article class="project project-large reveal">
-          <div class="project-content">
-            <div class="project-meta"><span>01</span><span>Applied AI · Secure lending workflow</span></div>
+        <div class="featured-grid">
+          <article class="feature reveal">
+            <div class="card-top"><span>Applied AI · Secure lending workflow</span><span class="badge badge-private">Private · case study</span></div>
             <h3>Assess Swift AI</h3>
-            <p class="project-intro">A lending-assessment platform being separated from vendor-specific runtime coupling and hardened around sensitive-document handling, reproducible local infrastructure and auditable review.</p>
-            <ul class="project-points">
-              <li>Private quarantine, byte-structure validation, malware scanning and exact-byte promotion</li>
-              <li>Cross-user database and storage isolation with synthetic clean-room verification</li>
-              <li>Assessment-scoped upload lifecycle, reconciliation, legal holds and fail-closed policy controls</li>
-              <li>Current public description reflects the latest uploaded PR stack; later local work is not presented as GitHub evidence</li>
+            <p>A lending-assessment platform hardened around sensitive-document handling, reproducible local infrastructure and auditable human review.</p>
+            <ul>
+              <li>Private upload quarantine, byte-level validation, malware scanning and exact-byte promotion</li>
+              <li>Cross-user database and storage isolation, verified with synthetic clean-room tests</li>
+              <li>Upload lifecycle, reconciliation, legal holds and fail-closed policy controls</li>
             </ul>
+            <div class="metric"><div><strong>60 → 15 min</strong><span>Review time per assessment</span></div><div><strong>144</strong><span>Backend and architecture checks</span></div></div>
             <div class="tags"><span>React</span><span>TypeScript</span><span>Supabase</span><span>Deno</span><span>PostgreSQL</span><span>Security</span></div>
-            <div class="project-links">
-              <a href="assess-swift-case-study.html">Read current case study <span>↗</span></a>
-              <a href="https://github.com/Lukeyone/credit-assessment-ai" target="_blank" rel="noreferrer">Open public workflow demo <span>↗</span></a>
-            </div>
-          </div>
-          <div class="project-visual agent-visual" aria-label="Stylised secure assessment workflow">
-            <div class="window-bar"><i></i><i></i><i></i><span>Secure assessment pipeline</span></div>
-            <div class="agent-flow">
-              <span>Quarantine</span><b>→</b><span>Validate</span><b>→</b><span>Scan</span><b>→</b><span>Promote</span>
-              <div class="agent-status"><small>Verification</small><strong>102 backend · 42 architecture</strong></div>
-              <div class="agent-status"><small>Decision boundary</small><strong>Human review retained</strong></div>
-            </div>
-          </div>
-        </article>
-
-        <div class="project-grid">
-          <article class="project project-card reveal">
-            <div class="project-visual predictor-visual" aria-label="Stylised crowdfunding prediction chart">
-              <div class="visual-label"><span>Campaign readiness</span><b>Decision support</b></div>
-              <div class="radial"><span>88.5</span><small>ROC-AUC</small></div>
-              <div class="mini-bars"><i style="height:37%"></i><i style="height:55%"></i><i style="height:44%"></i><i style="height:78%"></i><i style="height:68%"></i><i style="height:88%"></i></div>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>02</span><span>Machine learning · Decision support</span></div>
-              <h3>Crowdfunding Success Predictor</h3>
-              <p>A Flask application implementing a trained logistic-regression model without runtime pickle loading, paired with a structured 17-question campaign-readiness assessment.</p>
-              <div class="project-facts"><span><b>41</b> original model features</span><span><b>17</b> readiness questions</span></div>
-              <div class="tags"><span>Python</span><span>Flask</span><span>Logistic regression</span></div>
-              <div class="project-links"><a href="https://github.com/Lukeyone/crowdfunding-success-predictor" target="_blank" rel="noreferrer">View current repository <span>↗</span></a><a href="https://github.com/Lukeyone/Prediction-App" target="_blank" rel="noreferrer">Original inference service <span>↗</span></a></div>
-            </div>
+            <div class="links"><a href="assess-swift-case-study.html">Read the case study →</a><a href="https://github.com/Lukeyone/credit-assessment-ai" target="_blank" rel="noreferrer">Public workflow demo ↗</a></div>
           </article>
-
-          <article class="project project-card reveal">
-            <div class="project-visual data-visual" aria-label="Stylised supermarket data chart">
-              <div class="visual-label"><span>Transaction analysis</span><b>120,222 rows</b></div>
-              <div class="line-chart">
-                <svg viewBox="0 0 600 210" role="img" aria-label="Trend line illustration">
-                  <defs><linearGradient id="area" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#69e3c4" stop-opacity=".38"/><stop offset="1" stop-color="#69e3c4" stop-opacity="0"/></linearGradient></defs>
-                  <path class="chart-grid" d="M0 45H600M0 100H600M0 155H600"/>
-                  <path class="chart-area" d="M0 172 C55 150,80 161,125 126 S205 83,248 111 S330 155,380 99 S465 49,510 74 S565 61,600 34 L600 210 L0 210Z"/>
-                  <path class="chart-line" d="M0 172 C55 150,80 161,125 126 S205 83,248 111 S330 155,380 99 S465 49,510 74 S565 61,600 34"/>
-                </svg>
-              </div>
-              <div class="data-kpis"><span><small>Brands</small><b>2,431</b></span><span><small>Items</small><b>22,942</b></span><span><small>Categories</small><b>15</b></span></div>
-            </div>
-            <div class="project-content">
-              <div class="project-meta"><span>03</span><span>Data engineering · Advanced visualisation</span></div>
-              <h3>Australian Supermarket Duopoly Analysis</h3>
-              <p>SQL cleaning, Pandas feature engineering and formal visual analysis across scraped catalogues and a 120,222-row synthetic transaction dataset, contributed within a larger Airflow/Spark/PostgreSQL product.</p>
-              <div class="project-facts"><span><b>213</b> purchase dates</span><span><b>8</b> locations</span></div>
-              <div class="tags"><span>Python</span><span>SQL</span><span>Pandas</span><span>Airflow</span><span>Spark</span></div>
-              <div class="project-links"><a href="https://github.com/Lukeyone/australian-supermarket-duopoly-analysis" target="_blank" rel="noreferrer">View repository <span>↗</span></a></div>
-            </div>
-          </article>
-        </div>
-
-        <article class="project project-wide reveal">
-          <div class="project-visual vr-visual" aria-label="Stylised virtual reality programming blocks">
-            <div class="vr-world">
-              <div class="vr-orbit orbit-one"></div><div class="vr-orbit orbit-two"></div>
-              <div class="code-block block-a"><span>IF</span><small>path clear</small></div>
-              <div class="code-block block-b"><span>MOVE</span><small>forward</small></div>
-              <div class="code-block block-c"><span>LOOP</span><small>while true</small></div>
-              <div class="code-block block-d"><span>CALL</span><small>function</small></div>
-            </div>
-          </div>
-          <div class="project-content">
-            <div class="project-meta"><span>04</span><span>VR engineering · Human-computer interaction</span></div>
-            <h3>CubeCoder VR</h3>
-            <p class="project-intro">A complete VR block-based programming environment and controlled honours study. Users physically assemble executable programs from 3D blocks, then watch a custom interpreter guide a character through five puzzle levels.</p>
-            <div class="project-facts project-facts-large"><span><b>31</b> study participants</span><span><b>5</b> progressive levels</span><span><b>4</b> control-flow concepts</span></div>
-            <div class="tags"><span>Unity</span><span>C#</span><span>OpenXR</span><span>Custom interpreter</span><span>User research</span></div>
-            <div class="project-links"><a href="https://github.com/Lukeyone/VR-Block-Based-Programming-Environment-Thesis" target="_blank" rel="noreferrer">View repository <span>↗</span></a><a href="https://www.youtube.com/watch?v=SXKN5MoZjaQ" target="_blank" rel="noreferrer">Watch demonstration <span>↗</span></a></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section research-section" id="research">
-      <div class="shell">
-        <div class="section-heading reveal">
-          <div><p class="eyebrow">Scientific and machine-learning research</p><h2>Experiments with methods, evidence and limitations.</h2></div>
-          <p>Selected from a complete notebook audit and an independent mineral-resource research programme.</p>
-        </div>
-
-        <article class="project project-wide reveal">
-          <div class="project-visual phosphorus-visual" aria-label="Stylised global phosphorus resource network">
-            <div class="resource-ring ring-one"></div><div class="resource-ring ring-two"></div>
-            <div class="phosphorus-core">P</div>
-            <span class="resource-node node-one">Geology</span><span class="resource-node node-two">Fertiliser</span><span class="resource-node node-three">Food security</span><span class="resource-node node-four">Geopolitics</span>
-          </div>
-          <div class="project-content">
-            <div class="project-meta"><span>05</span><span>Critical minerals · Independent research</span></div>
-            <h3>Peak Phosphorus, Food Security and Geopolitical Conflict</h3>
-            <p class="project-intro">A 25-page systems analysis connecting phosphate geology, fertiliser production, reserve economics, supply chains and geopolitical concentration.</p>
-            <ul class="project-points">
-              <li>Traced the original 2070 peak-phosphorus forecast and later debate</li>
-              <li>Distinguished physical resources, economic reserves and affordable fertiliser supply</li>
-              <li>Interviewed PhD researchers internationally to identify contested assumptions and research gaps</li>
-              <li>Developed scenario pathways around export controls, alliances, processing dependencies and food-price transmission</li>
+          <article class="feature reveal">
+            <div class="card-top"><span>AI agents · Lead research</span><span class="badge badge-public">Public repo</span></div>
+            <h3>LeadPulse</h3>
+            <p>A privacy-first local app that compares Google results with ChatGPT and Gemini recommendations to find businesses with an AI-visibility gap, then prepares research and outreach drafts for a person to review.</p>
+            <ul>
+              <li>Finds public contact details and exports structured research data</li>
+              <li>API keys stay server-side; private-network requests are blocked during discovery</li>
+              <li>Never sends email on its own: every draft is human-reviewed</li>
             </ul>
-            <div class="tags"><span>Mineral resources</span><span>Food security</span><span>Supply chains</span><span>Geopolitics</span></div>
-            <div class="project-links"><a href="phosphorus-research.html">Read research case study <span>↗</span></a></div>
-          </div>
-        </article>
-
-        <div class="project-grid">
-          <article class="project project-card reveal">
-            <div class="project-visual vision-visual" aria-label="Stylised image-classification grid"><div class="vision-grid"><span>Pest</span><span>Waste</span><span>CNN</span><span>ResNet</span></div></div>
-            <div class="project-content">
-              <div class="project-meta"><span>06</span><span>PyTorch · Computer vision</span></div>
-              <h3>Custom CNNs and Domain Shift</h3>
-              <p>Built custom CNNs for nine-class pest and ten-class waste recognition, with profiling, class-balance experiments, per-class evaluation and independently sourced out-of-domain images.</p>
-              <div class="project-facts"><span><b>0.83</b> pest weighted F1</span><span><b>70.3%</b> waste test accuracy</span></div>
-              <div class="tags"><span>PyTorch</span><span>CNNs</span><span>ResNet-18</span><span>Profiler</span></div>
-              <div class="project-links"><a href="ml-research.html#computer-vision">Read case study <span>↗</span></a></div>
-            </div>
-          </article>
-
-          <article class="project project-card reveal">
-            <div class="project-visual language-visual" aria-label="Stylised language model adaptation"><div><div class="token-stream"><span>policy</span><span>rights</span><span>evidence</span><span>domain</span></div><strong>GPT-2</strong></div></div>
-            <div class="project-content">
-              <div class="project-meta"><span>07</span><span>PyTorch · Transformer adaptation</span></div>
-              <h3>Domain-Specific GPT-2 Fine-Tuning</h3>
-              <p>Fully fine-tuned GPT-2 on approximately 500,000 characters of specialist policy material and compared in-domain improvement with related-domain generalisation.</p>
-              <div class="project-facts"><span><b>24.55 → 10.14</b> in-domain perplexity</span><span><b>28.08 → 20.41</b> related-domain perplexity</span></div>
-              <div class="tags"><span>Hugging Face</span><span>Transformers</span><span>Causal LM</span></div>
-              <div class="project-links"><a href="ml-research.html#gpt2">Read case study <span>↗</span></a></div>
-            </div>
-          </article>
-
-          <article class="project project-card reveal">
-            <div class="project-visual sensor-visual" aria-label="Stylised environmental sensor clusters"><div class="sensor-axis"></div><div class="sensor-points"></div><span>Weak separation documented honestly</span></div>
-            <div class="project-content">
-              <div class="project-meta"><span>08</span><span>Environmental data · Unsupervised ML</span></div>
-              <h3>Microclimate Sensor Clustering</h3>
-              <p>Applied imputation, standardisation, PCA, K-Means, DBSCAN and agglomerative clustering to environmental observations, concluding that the tested representation contained weak natural separation.</p>
-              <div class="project-facts"><span><b>95%</b> PCA variance retained</span><span><b>0.226</b> best silhouette</span></div>
-              <div class="tags"><span>PCA</span><span>K-Means</span><span>DBSCAN</span></div>
-              <div class="project-links"><a href="ml-research.html#microclimate">Read case study <span>↗</span></a></div>
-            </div>
-          </article>
-
-          <article class="project project-card reveal">
-            <div class="project-visual food-visual" aria-label="Stylised food classification hierarchy"><div class="food-tree"><span>Nutrients</span><b>→</b><span>Food groups</span></div></div>
-            <div class="project-content">
-              <div class="project-meta"><span>09</span><span>Scientific tabular data · Classification</span></div>
-              <h3>Australian Food Classification</h3>
-              <p>Reconciled incompatible nutrition sources and hierarchical food labels before comparing decision trees and random forests across train, validation and test sets.</p>
-              <div class="project-facts"><span><b>87–89%</b> random-forest test accuracy</span><span><b>79–83%</b> decision-tree test accuracy</span></div>
-              <div class="tags"><span>Random forest</span><span>Decision tree</span><span>Data quality</span></div>
-              <div class="project-links"><a href="ml-research.html#food-classification">Read case study <span>↗</span></a></div>
-            </div>
+            <div class="metric"><div><strong>~90%</strong><span>Less time on prospect research and drafting</span></div></div>
+            <div class="tags"><span>Node.js</span><span>OpenAI API</span><span>Gemini API</span><span>Serper.dev</span><span>Privacy engineering</span></div>
+            <div class="links"><a href="https://github.com/Lukeyone/Leadpulse" target="_blank" rel="noreferrer">View repository ↗</a></div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section private-section">
-      <div class="shell private-grid reveal">
-        <div>
-          <p class="eyebrow">Confidential commercial work</p>
-          <h2>Strong engineering is not always public.</h2>
-          <p>Private projects are described from their current repository documentation without publishing client source, customer records or operational credentials.</p>
-        </div>
-        <article class="private-card">
-          <div class="lock-icon" aria-hidden="true"><span></span></div>
-          <p class="private-label">Private repository · RevitAPI</p>
-          <h3>Revit design exploration and batch rendering</h3>
-          <p>Built a roughly 4,000-line Python/pyRevit prototype with a multi-tab WPF interface to expand object/material/view/design-option combinations, apply and restore temporary model changes, and export PNG, FBX and JSON scene metadata. The product direction later moved to C#.</p>
-          <div class="private-footer"><span>Python</span><span>C#</span><span>Revit API</span><span>WPF/XAML</span><span>Design automation</span></div>
-          <small>Repository remains private to protect company-specific development artefacts.</small>
-        </article>
-      </div>
-    </section>
-
-    <section class="section experience-section" id="experience">
+    <!-- All projects -->
+    <section class="section" id="projects">
       <div class="shell">
-        <div class="section-heading reveal">
-          <div><p class="eyebrow">Experience</p><h2>Commercial delivery across AI, data and software.</h2></div>
-          <p>From ambiguous problem and evidence gathering through technical design, implementation, testing and iteration.</p>
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Projects</p><h2>Everything I've built</h2></div>
+          <p>Public repositories, research and confidential commercial systems. Private work is described without exposing client source, data or credentials.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects" data-filters>
+          <button class="filter" type="button" aria-pressed="true" data-filter="all">All</button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="ai">AI &amp; automation</button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="ml">Data &amp; ML</button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="software">Software</button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="research">Research</button>
+          <button class="filter" type="button" aria-pressed="false" data-filter="commercial">Commercial</button>
+        </div>
+
+        <div class="project-grid" data-projects>
+          <article class="card reveal" data-tags="ai commercial">
+            <div class="card-top"><span>Team 400 · AI operations</span><span class="badge badge-private">Private</span></div>
+            <h3>Event Organiser</h3>
+            <p>An AI operations agent that runs the admin behind paid training events. It turns new Stripe purchases into attendee records, tax invoices, welcome and pre-event emails, drafts inbox replies for review and sends a morning digest of anything that needs a person.</p>
+            <div class="facts"><span><b>Hourly</b> scheduled runs</span><span><b>Dry-run</b> guard before going live</span></div>
+            <div class="tags"><span>Python</span><span>Claude</span><span>Stripe</span><span>Microsoft Graph</span><span>Automated tests</span></div>
+          </article>
+
+          <article class="card reveal" data-tags="ai software">
+            <div class="card-top"><span>Responsible AI · Lending</span><span class="badge badge-public">Public</span></div>
+            <h3>Credit Assessment AI</h3>
+            <p>A credential-free React demo of a lender-facing assessment workflow: applicant intake, document-completeness checks, financial ratios, explainable risk indicators and human review.</p>
+            <div class="tags"><span>React</span><span>TypeScript</span><span>Vite</span><span>Explainability</span></div>
+            <div class="links"><a href="https://github.com/Lukeyone/credit-assessment-ai" target="_blank" rel="noreferrer">View repository ↗</a></div>
+          </article>
+
+          <article class="card reveal" data-tags="ml software">
+            <div class="card-top"><span>Machine learning · Decision support</span><span class="badge badge-public">Public</span></div>
+            <h3>Crowdfunding Success Predictor</h3>
+            <p>A Flask app that serves a trained logistic-regression model without runtime pickle loading, paired with a 17-question campaign-readiness assessment.</p>
+            <div class="facts"><span><b>88.5%</b> ROC-AUC</span><span><b>41</b> model features</span></div>
+            <div class="tags"><span>Python</span><span>Flask</span><span>scikit-learn</span></div>
+            <div class="links"><a href="https://github.com/Lukeyone/crowdfunding-success-predictor" target="_blank" rel="noreferrer">Repository ↗</a><a href="https://github.com/Lukeyone/Prediction-App" target="_blank" rel="noreferrer">Original inference service ↗</a></div>
+          </article>
+
+          <article class="card reveal" data-tags="ml">
+            <div class="card-top"><span>Data engineering · Analytics</span><span class="badge badge-public">Public</span></div>
+            <h3>Australian Supermarket Duopoly Analysis</h3>
+            <p>SQL cleaning, Pandas feature engineering and formal visual analysis across scraped catalogues and a 120,222-row synthetic transaction dataset, within a Dockerised Airflow, Spark and PostgreSQL pipeline.</p>
+            <div class="facts"><span><b>120,222</b> synthetic rows</span><span><b>22,942</b> items</span></div>
+            <div class="tags"><span>Python</span><span>SQL</span><span>Pandas</span><span>Airflow</span><span>Spark</span></div>
+            <div class="links"><a href="https://github.com/Lukeyone/australian-supermarket-duopoly-analysis" target="_blank" rel="noreferrer">View repository ↗</a></div>
+          </article>
+
+          <article class="card reveal" data-tags="software research">
+            <div class="card-top"><span>VR · Honours thesis</span><span class="badge badge-public">Public</span></div>
+            <h3>CubeCoder VR</h3>
+            <p>A VR block-based programming environment where users assemble programs from 3D blocks and a custom C# interpreter runs them through five puzzle levels. Evaluated in a controlled study.</p>
+            <div class="facts"><span><b>31</b> study participants</span><span><b>5</b> levels</span></div>
+            <div class="tags"><span>Unity</span><span>C#</span><span>OpenXR</span><span>User research</span></div>
+            <div class="links"><a href="https://github.com/Lukeyone/VR-Block-Based-Programming-Environment-Thesis" target="_blank" rel="noreferrer">Repository ↗</a><a href="https://www.youtube.com/watch?v=SXKN5MoZjaQ" target="_blank" rel="noreferrer">Watch demo ↗</a></div>
+          </article>
+
+          <article class="card reveal" data-tags="research">
+            <div class="card-top"><span>Critical minerals · Independent research</span><span class="badge">Report</span></div>
+            <h3>Peak Phosphorus, Food Security and Geopolitics</h3>
+            <p>A 25-page systems analysis linking phosphate geology, fertiliser production, reserve economics and supply-chain concentration, informed by interviews with PhD researchers.</p>
+            <div class="tags"><span>Mineral resources</span><span>Food security</span><span>Scenario analysis</span></div>
+            <div class="links"><a href="phosphorus-research.html">Read the case study →</a></div>
+          </article>
+
+          <article class="card reveal" data-tags="ml research">
+            <div class="card-top"><span>PyTorch · Computer vision</span><span class="badge">Research</span></div>
+            <h3>Custom CNNs and Domain Shift</h3>
+            <p>Custom CNNs for nine-class pest and ten-class waste recognition, with profiling, class-balance experiments and independently sourced out-of-domain test images.</p>
+            <div class="facts"><span><b>0.83</b> pest weighted F1</span><span><b>70.3%</b> waste accuracy</span></div>
+            <div class="tags"><span>PyTorch</span><span>CNNs</span><span>ResNet-18</span></div>
+            <div class="links"><a href="ml-research.html#computer-vision">Read the case study →</a></div>
+          </article>
+
+          <article class="card reveal" data-tags="ml research ai">
+            <div class="card-top"><span>PyTorch · Language models</span><span class="badge">Research</span></div>
+            <h3>Domain-Specific GPT-2 Fine-Tuning</h3>
+            <p>Fully fine-tuned GPT-2 on about 500,000 characters of specialist policy text and compared in-domain gains with related-domain generalisation.</p>
+            <div class="facts"><span><b>24.55 → 10.14</b> in-domain perplexity</span></div>
+            <div class="tags"><span>Hugging Face</span><span>Transformers</span><span>Causal LM</span></div>
+            <div class="links"><a href="ml-research.html#gpt2">Read the case study →</a></div>
+          </article>
+
+          <article class="card reveal" data-tags="ml research">
+            <div class="card-top"><span>Environmental data · Unsupervised ML</span><span class="badge">Research</span></div>
+            <h3>Microclimate Sensor Clustering</h3>
+            <p>Imputation, PCA, K-Means, DBSCAN and agglomerative clustering on environmental sensor data, concluding honestly that the representation had weak natural separation.</p>
+            <div class="facts"><span><b>0.226</b> best silhouette</span></div>
+            <div class="tags"><span>PCA</span><span>K-Means</span><span>DBSCAN</span></div>
+            <div class="links"><a href="ml-research.html#microclimate">Read the case study →</a></div>
+          </article>
+
+          <article class="card reveal" data-tags="ml research">
+            <div class="card-top"><span>Scientific tabular data</span><span class="badge">Research</span></div>
+            <h3>Australian Food Classification</h3>
+            <p>Reconciled incompatible nutrition sources and hierarchical food labels, then compared decision trees and random forests across train, validation and test sets.</p>
+            <div class="facts"><span><b>87–89%</b> random-forest accuracy</span></div>
+            <div class="tags"><span>Random forest</span><span>Decision tree</span><span>Data quality</span></div>
+            <div class="links"><a href="ml-research.html#food-classification">Read the case study →</a></div>
+          </article>
+
+          <article class="card reveal" data-tags="ai software commercial" id="ai-mentions-tracker">
+            <div class="card-top"><span>SkyScale · AI search</span><span class="badge badge-private">Private</span></div>
+            <h3>AI Mentions Tracker</h3>
+            <p>A full-stack AI-search visibility platform that runs grounded Gemini audits, uses structured model judging to classify brand mentions and citations, and produces daily analytical rollups.</p>
+            <div class="tags"><span>Next.js</span><span>FastAPI</span><span>PostgreSQL</span><span>Vertex AI</span><span>Google Cloud</span></div>
+          </article>
+
+          <article class="card reveal" data-tags="ai ml commercial" id="grant-search-finder">
+            <div class="card-top"><span>LIFTWOMEN Group · Automation</span><span class="badge badge-private">Private</span></div>
+            <h3>Grant Search Finder</h3>
+            <p>An AI-assisted funding-discovery workflow that replaced manual grant sourcing with structured extraction, duplicate detection, expiry checks, admin approval and member access.</p>
+            <div class="tags"><span>Python</span><span>JavaScript</span><span>AWS</span><span>AI extraction</span></div>
+          </article>
+
+          <article class="card reveal" data-tags="software commercial" id="jp-pro-engineering-deliverables-automation">
+            <div class="card-top"><span>Design Consulting · CAD automation</span><span class="badge badge-private">Private</span></div>
+            <h3>JP-PRO Engineering Deliverables</h3>
+            <p>A configurable C#/.NET Autodesk Vault Job Processor extension that reacts to lifecycle transitions and generates controlled PDF, STEP, IGES, DXF and sheet-metal outputs, driven by XML rules.</p>
+            <div class="tags"><span>C#</span><span>.NET</span><span>Autodesk Vault</span><span>Inventor</span><span>XML</span></div>
+          </article>
+
+          <article class="card reveal" data-tags="software commercial" id="revit-design-exploration-batch-renderer">
+            <div class="card-top"><span>Design Consulting · BIM automation</span><span class="badge badge-private">Private</span></div>
+            <h3>Revit Design Exploration and Batch Rendering</h3>
+            <p>A roughly 4,000-line Python/pyRevit prototype with a multi-tab WPF interface that expands object, material, view and design-option combinations and exports PNG, FBX and JSON scene data. Later moved to C#.</p>
+            <div class="tags"><span>Python</span><span>C#</span><span>Revit API</span><span>WPF</span></div>
+          </article>
+
+          <article class="card reveal" data-tags="software commercial" id="price-hunter-pro">
+            <div class="card-top"><span>SkyScale · Retail search</span><span class="badge badge-private">Private</span></div>
+            <h3>Price Hunter Pro</h3>
+            <p>An Australian retail meta-search prototype that queries eBay, Google Shopping and retailer fallbacks in parallel, normalises results into one schema and flags possible grey-market offers.</p>
+            <div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span><span>Puppeteer</span><span>Firestore</span></div>
+          </article>
+
+          <article class="card reveal" data-tags="software commercial" id="ai-visibility-website-platform">
+            <div class="card-top"><span>SkyScale · Web platform</span><span class="badge badge-private">Private</span></div>
+            <h3>AI Visibility Website Platform</h3>
+            <p>A family of responsive React sites covering SkyScale's company site, AEO/GEO services, audits, pricing and conversion journeys, plus client prototypes such as a legal-services site built around urgent mobile contact.</p>
+            <div class="tags"><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Schema.org</span></div>
+          </article>
+
+          <article class="card reveal" data-tags="software commercial" id="html-to-pdf-reporting-utility">
+            <div class="card-top"><span>SkyScale · Reporting</span><span class="badge badge-private">Private</span></div>
+            <h3>HTML-to-PDF Reporting Utility</h3>
+            <p>A Puppeteer tool that loads local or hosted HTML, waits for network and fonts, applies print-specific layout rules and exports each report section as a correctly paginated PDF page.</p>
+            <div class="tags"><span>Node.js</span><span>Puppeteer</span><span>Print CSS</span></div>
+          </article>
+        </div>
+        <p class="private-note">Private repositories stay private because they hold client intellectual property, configuration or operational detail. I'm happy to walk through any of them in an interview.</p>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Experience</p><h2>Where I've worked</h2></div>
+          <p>From an ambiguous problem through evidence gathering, design, build, testing and iteration.</p>
         </div>
         <div class="timeline">
-          <article class="timeline-item reveal">
-            <div class="timeline-date">2026 — Present</div>
-            <div class="timeline-main"><div class="timeline-title"><h3>AI Consultant & Software Engineer</h3><span>SkyScale</span></div><p>Build AI automation, n8n workflows, websites and decision-support systems. Work has reduced document review time from 60 to 15 minutes and report preparation by 75%, while supporting measurable AI-search and website outcomes.</p><div class="tags"><span>AI automation</span><span>n8n</span><span>Python</span><span>TypeScript</span><span>Vercel</span></div></div>
+          <article class="job reveal">
+            <div class="job-date">2025 – Present</div>
+            <div>
+              <h3>AI Consultant &amp; Software Engineer <span>· SkyScale</span></h3>
+              <p>Build AI agents, n8n automation, AI-search research tools, full-stack prototypes and conversion-focused websites. Results include cutting document review from 60 to 15 minutes and report preparation by 75%, plus client gains of +60% AI-search citations, +80% website clicks and +50% booking rate.</p>
+              <div class="tags"><span>AI agents</span><span>n8n</span><span>Python</span><span>TypeScript</span><span>Vercel</span></div>
+            </div>
           </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-date">2024 — 2026</div>
-            <div class="timeline-main"><div class="timeline-title"><h3>Software Engineer & Data Analyst</h3><span>LIFTWOMEN Group</span></div><p>Built crowdfunding analysis, predictive modelling and reusable campaign-support tools across incomplete commercial data, translating model output into practical scoring and recommendation products.</p><div class="tags"><span>Python</span><span>Machine learning</span><span>Snowflake</span><span>Tableau</span><span>ETL/ELT</span></div></div>
+          <article class="job reveal">
+            <div class="job-date">2024 – 2025</div>
+            <div>
+              <h3>Software Engineer &amp; Data Scientist <span>· LIFTWOMEN Group</span></h3>
+              <p>Built crowdfunding analysis, predictive models and campaign-support tools on incomplete commercial data, helping lift programme success from 18% to 42%.</p>
+              <div class="tags"><span>Python</span><span>Machine learning</span><span>Snowflake</span><span>Tableau</span><span>ETL/ELT</span></div>
+            </div>
           </article>
-          <article class="timeline-item reveal">
-            <div class="timeline-date">2023 — 2024</div>
-            <div class="timeline-main"><div class="timeline-title"><h3>Full-Stack Software Engineer</h3><span>Design Consulting Pty Ltd</span></div><p>Developed design-automation software from Python prototype toward a C# product, integrating CAD/BIM APIs, desktop interfaces, cloud services, databases and automated render workflows.</p><div class="tags"><span>Python</span><span>C#</span><span>.NET</span><span>Revit</span><span>Azure</span></div></div>
+          <article class="job reveal">
+            <div class="job-date">2023 – 2024</div>
+            <div>
+              <h3>Full-Stack Software Engineer <span>· Design Consulting</span></h3>
+              <p>Developed design-automation software from a Python prototype to a C# product, integrating Revit, AutoCAD and Autodesk Vault with Azure, PostgreSQL and automated render workflows.</p>
+              <div class="tags"><span>Python</span><span>C#</span><span>.NET</span><span>Revit API</span><span>Azure</span></div>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section about-section" id="about">
-      <div class="shell about-grid">
-        <div class="about-profile reveal">
-          <div class="portrait-wrap"><img src="https://avatars.githubusercontent.com/u/3060457?v=4" alt="Lachlan McDonald" width="320" height="320"></div>
-          <div class="profile-caption"><strong>Lachlan McDonald</strong><span>Brisbane · Available to relocate to Sydney</span></div>
+    <!-- Skills, approach and education -->
+    <section class="section" id="skills">
+      <div class="shell">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Skills</p><h2>What I work with</h2></div>
         </div>
-        <div class="about-copy reveal">
-          <p class="eyebrow">About</p>
-          <h2>Technical depth with evidence-first judgement.</h2>
-          <p class="about-lede">I am an applied AI and machine learning engineer focused on systems that remain useful when inputs are noisy, evidence conflicts and real people must review the result.</p>
-          <p>My background spans agentic workflows, computer vision, language-model adaptation, scientific and commercial data, full-stack delivery, automation and human-computer interaction.</p>
-          <div class="principles">
-            <div><span>01</span><strong>Define the boundary</strong><p>Separate what the evidence supports from what the system must not claim.</p></div>
-            <div><span>02</span><strong>Keep deterministic work deterministic</strong><p>Use models for ambiguity, not arithmetic or permission checks.</p></div>
-            <div><span>03</span><strong>Test failure modes</strong><p>Domain shift, missing evidence, conflicts and provider failure belong in evaluation.</p></div>
-            <div><span>04</span><strong>Communicate uncertainty</strong><p>Make limitations and trade-offs inspectable to technical and domain stakeholders.</p></div>
+        <div class="skills reveal">
+          <div class="panel"><h3>Applied AI</h3><p>LLM applications, AI agents, RAG, grounded search, structured output, multimodal workflows, evaluation and human-in-the-loop design.</p></div>
+          <div class="panel"><h3>Data &amp; machine learning</h3><p>Python, SQL, Pandas, scikit-learn, PyTorch, Hugging Face, Snowflake, Matillion, Tableau, PostgreSQL and ETL/ELT.</p></div>
+          <div class="panel"><h3>Software</h3><p>TypeScript, React, Next.js, Node.js, FastAPI, Flask, C#/.NET, REST APIs, testing, Git and CI/CD.</p></div>
+          <div class="panel"><h3>Cloud, automation &amp; platforms</h3><p>AWS, Azure, Google Cloud, Supabase, Vercel, Docker, n8n, GitHub Actions, Revit API, Autodesk Vault, Unity and OpenXR.</p></div>
+        </div>
+
+        <div class="section-head reveal" style="margin-top:4rem">
+          <div><p class="eyebrow">How I work</p><h2>Principles</h2></div>
+        </div>
+        <div class="principles reveal">
+          <div><strong>Define the boundary</strong><p>Separate what the evidence supports from what the system must never claim.</p></div>
+          <div><strong>Keep deterministic work deterministic</strong><p>Use models for ambiguity, not arithmetic or permission checks.</p></div>
+          <div><strong>Test the failure modes</strong><p>Domain shift, missing evidence and provider outages belong in evaluation.</p></div>
+          <div><strong>Show the uncertainty</strong><p>Make limits and trade-offs visible to technical and business stakeholders.</p></div>
+        </div>
+
+        <div class="section-head reveal" style="margin-top:4rem">
+          <div><p class="eyebrow">Education</p><h2>Qualifications</h2></div>
+        </div>
+        <div class="two-col reveal">
+          <div class="panel"><h3>Master of Data Science (Distinction)</h3><p>Deakin University · deep learning, data engineering, machine learning and analytics.</p></div>
+          <div class="panel"><h3>Bachelor of Software Engineering (Honours)</h3><p>The University of Queensland · thesis on a VR programming environment with a controlled user study.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+      <div class="shell">
+        <div class="contact-card reveal">
+          <div>
+            <p class="eyebrow">Let's talk</p>
+            <h2>Looking for an engineer who connects AI to real operational evidence?</h2>
+            <p>I'm open to full-time applied AI, data engineering and software engineering roles, and happy to relocate anywhere in Australia.</p>
+          </div>
+          <div class="contact-links">
+            <a class="button button-primary" href="mailto:lachlanmcdonald2000@gmail.com">lachlanmcdonald2000@gmail.com</a>
+            <a class="button" href="https://www.linkedin.com/in/lachlanmcdonaldtech" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+            <a class="button" href="https://github.com/Lukeyone" target="_blank" rel="noreferrer">GitHub ↗</a>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="section capabilities-section">
-      <div class="shell capabilities-grid">
-        <div class="capabilities-heading reveal"><p class="eyebrow">Capabilities</p><h2>AI research and production-minded software.</h2></div>
-        <div class="capability-list reveal">
-          <div><span>Agentic AI</span><p>Typed workflows, RAG, structured output, explicit handoffs, human review, evaluation and failure handling.</p></div>
-          <div><span>Deep learning</span><p>PyTorch, custom CNNs, ResNet-18, Hugging Face Transformers, fine-tuning, profiling, TensorBoard and domain-shift analysis.</p></div>
-          <div><span>Data & ML</span><p>Python, SQL, Pandas, scikit-learn, feature engineering, clustering, model evaluation, Snowflake, Matillion, Tableau and PostgreSQL.</p></div>
-          <div><span>Software & cloud</span><p>TypeScript, React, FastAPI/Flask, C#/.NET, GitHub Actions, Supabase, AWS, Azure, Vercel, Docker and n8n.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section education-section">
-      <div class="shell education-grid reveal">
-        <div><p class="eyebrow">Education</p><h2>Research-backed engineering.</h2></div>
-        <div class="degree"><span>Master of Data Science</span><strong>Deakin University</strong><p>Distinction average · Deep learning, data engineering, machine learning and analytics</p></div>
-        <div class="degree"><span>Bachelor of Software Engineering (Honours)</span><strong>The University of Queensland</strong><p>VR programming environment, custom interpreter and controlled user study</p></div>
-      </div>
-    </section>
-
-    <section class="contact-section">
-      <div class="shell contact-card reveal">
-        <div><p class="eyebrow">Let’s work together</p><h2>Looking for an engineer who can connect AI to scientific or operational evidence?</h2></div>
-        <div class="contact-side"><p>Available for full-time applied AI and machine-learning work, and willing to relocate to Sydney.</p><a class="button button-light" href="mailto:lachlanmcdonald2000@gmail.com">Start a conversation <span>↗</span></a></div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="shell footer-grid">
-      <div><strong>Lachlan McDonald</strong><p>Applied AI · Machine Learning · Software Engineering</p></div>
-      <div class="footer-links"><a href="https://github.com/Lukeyone" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/lachlanmcdonaldtech" target="_blank" rel="noreferrer">LinkedIn</a><a href="mailto:lachlanmcdonald2000@gmail.com">Email</a></div>
-      <p class="copyright">© <span data-year></span> Lachlan McDonald</p>
+      <span>© <span data-year>2026</span> Lachlan McDonald · Brisbane, Australia</span>
+      <nav aria-label="Footer"><a href="research.html">Research archive</a><a href="https://github.com/Lukeyone" target="_blank" rel="noreferrer">GitHub</a><a href="https://www.linkedin.com/in/lachlanmcdonaldtech" target="_blank" rel="noreferrer">LinkedIn</a></nav>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="home.js"></script>
 </body>
 </html>

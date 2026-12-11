@@ -2,16 +2,11 @@
 
 Source for [lukeyone.github.io](https://lukeyone.github.io), a static portfolio focused on applied AI, machine learning, scientific data, data engineering and software engineering.
 
-## Current portfolio evidence
+## What's on the site
 
-The site now highlights:
-
-- **Assess Swift AI** — the latest uploaded secure lending-assessment PR stack, with private upload quarantine, file validation, malware scanning, cross-user isolation, lifecycle reconciliation and clean-room verification.
-- **Crowdfunding Success Predictor** — a portfolio-safe Flask implementation of a trained logistic-regression workflow plus a structured campaign-readiness assessment.
-- **Australian Supermarket Duopoly Analysis** — SQL, pandas, advanced visualisation and a Dockerised Airflow/Spark/PostgreSQL pipeline.
-- **CubeCoder VR** — a Unity/OpenXR visual-programming environment and controlled honours study.
-- **Peak Phosphorus research** — independent technical research connecting phosphate geology, processing, fertiliser systems, food security and geopolitical risk.
-- **PyTorch computer vision, GPT-2 fine-tuning, microclimate clustering and Australian food classification** — consolidated in a methodology-first ML research case study.
+- **Featured:** Assess Swift AI (secure lending assessment, private with case study) and LeadPulse (AI-visibility lead research, public).
+- **Projects grid** (filterable by AI, Data & ML, Software, Research, Commercial): Event Organiser, Credit Assessment AI, Crowdfunding Success Predictor, Australian Supermarket Duopoly Analysis, CubeCoder VR, Peak Phosphorus research, four ML research studies and six confidential commercial systems.
+- **Experience, skills, principles, education and contact.**
 
 ## Evidence rules
 
@@ -27,22 +22,23 @@ Portfolio claims follow these rules:
 
 ```text
 .
-├── index.html
-├── assess-swift-case-study.html
-├── phosphorus-research.html
+├── index.html                   # homepage (all content is static HTML)
+├── home.css / home.js           # homepage design system, theme toggle, project filters
+├── assess-swift-case-study.html # case studies and research archive
 ├── ml-research.html
-├── profile.json
-├── case-study.css
-├── styles-base.css
-├── styles-projects.css
-├── styles-sections.css
-├── styles-responsive.css
-└── script.js
+├── phosphorus-research.html
+├── research.html
+├── styles-*.css, case-study.css, script.js  # styles and script for the case-study pages
+├── 404.html, sitemap.xml, robots.txt, favicon.svg
 ```
 
-## Updating profile information
+## Updating content
 
-Edit `profile.json` to update the visible identity content without changing the page layout. The static HTML remains as a fallback when JavaScript is unavailable.
+All homepage content lives directly in `index.html`, so it shows without JavaScript and search engines see it. To add a project, copy one `<article class="card">` in the `#projects` grid and set its `data-tags` to any of `ai`, `ml`, `software`, `research`, `commercial` so the filters pick it up.
+
+## Hosting
+
+The site is served free by GitHub Pages from the `main` branch. To use a custom domain, add a `CNAME` file with the domain and point the domain's DNS at GitHub Pages (Settings → Pages).
 
 ## Local preview
 
